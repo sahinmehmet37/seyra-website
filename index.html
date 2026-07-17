@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seyra — Çocuğunuz nerede, güvende mi? Seyra biliyor.</title>
+<meta name="description" content="Seyra; canlı konum takibi, güvenli bölgeler, SOS acil bildirimi ve cihaz üzerinde mesaj risk analizi ile ailenizi korur. Mesajlar asla cihazdan çıkmaz. KVKK ve GDPR uyumlu.">
+<meta name="keywords" content="çocuk takip uygulaması, aile güvenliği, konum takibi, ebeveyn kontrolü, güvenli bölge, SOS acil durum">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://seyraapp.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Seyra">
+<meta property="og:title" content="Seyra — Çocuğunuz nerede, güvende mi? Seyra biliyor.">
+<meta property="og:description" content="Canlı konum, güvenli bölgeler, SOS acil bildirimi ve cihaz üzerinde mesaj risk analizi. Mesajlar asla cihazdan çıkmaz.">
+<meta property="og:image" content="https://seyraapp.com/assets/img/og-image-icon.png">
+<meta property="og:url" content="https://seyraapp.com/">
+<meta property="og:locale" content="tr_TR">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Seyra — Çocuğunuz nerede, güvende mi? Seyra biliyor.">
+<meta name="twitter:description" content="Canlı konum, güvenli bölgeler, SOS acil bildirimi ve cihaz üzerinde mesaj risk analizi. Mesajlar asla cihazdan çıkmaz.">
+<meta name="twitter:image" content="https://seyraapp.com/assets/img/og-image-icon.png">
+
+<!-- Favicons -->
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Seyra",
+  "url": "https://seyraapp.com/",
+  "logo": "https://seyraapp.com/assets/img/logo.png",
+  "description": "Seyra; ebeveynlerin çocuk güvenliğini desteklemesi için konum takibi, güvenli bölgeler, SOS bildirimi ve cihaz üzerinde mesaj risk analizi sunan bir aile güvenliği uygulamasıdır.",
+  "email": "privacy@seyraapp.com",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Seyra",
+  "operatingSystem": "Android",
+  "applicationCategory": "Aile Güvenliği",
+  "description": "Canlı konum takibi, güvenli bölgeler, SOS acil bildirimi, ekran süresi ve cihaz üzerinde mesaj risk analizi ile aile güvenliği uygulaması.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "TRY",
+    "availability": "https://schema.org/PreOrder"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Seyra"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Seyra çocuğumun mesajlarını okuyor mu?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Mesaj analizi tamamen çocuğunuzun telefonunda yapılır; sunucularımıza yalnızca bir risk skoru ve kategori bilgisi ulaşır, mesaj içeriği asla cihazdan çıkmaz." }
+    },
+    {
+      "@type": "Question",
+      "name": "Seyra çocuğumun verilerini nasıl koruyor?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Tüm veriler şifreli olarak iletilir ve saklanır. KVKK ve GDPR ilkelerine uygun şekilde yalnızca ebeveyn güvenliği amacıyla işlenir." }
+    },
+    {
+      "@type": "Question",
+      "name": "Seyra pil tüketimini ne kadar etkiler?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Seyra, konum güncellemelerini akıllı aralıklarla optimize eden düşük güç modunda çalışacak şekilde tasarlanmıştır." }
+    },
+    {
+      "@type": "Question",
+      "name": "Seyra hangi telefonlarda çalışır?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Seyra öncelikle Android cihazlar için geliştirilmektedir." }
+    },
+    {
+      "@type": "Question",
+      "name": "Seyra ücretli mi?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Lansman planı ve fiyatlandırma yakında Google Play üzerinden duyurulacaktır." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="#" class="brand">
+      <img src="assets/img/logo.png" alt="Seyra logosu" width="36" height="36">
+      Seyra
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#ozellikler">Özellikler</a>
+      <a href="#guven">Güvenlik</a>
+      <a href="#nasil-calisir">Nasıl Çalışır</a>
+      <a href="#sss">SSS</a>
+      <a href="privacy.html">Gizlilik</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#nasil-calisir" class="btn btn-ghost">Nasıl Çalışır</a>
+      <a href="#cta" class="btn btn-primary">Erken Erişim</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menüyü aç" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="dot"></span> Aile güvenliği, yeniden tasarlandı</span>
+        <h1>Çocuğunuz nerede,<br><span class="accent">güvende mi?</span><br>Seyra biliyor.</h1>
+        <p class="lead">Canlı konum, güvenli bölgeler, SOS acil bildirimi ve cihaz üzerinde çalışan mesaj risk analizi ile ailenizi bir arada ve güvende tutun — mahremiyetten ödün vermeden.</p>
+        <div class="hero-actions">
+          <a href="#cta" class="btn btn-primary">Erken erişime katıl</a>
+          <span class="badge-soon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1018 0 9 9 0 00-18 0z"/><path d="M12 7v5l3 2"/></svg>
+            Yakında Google Play'de
+          </span>
+        </div>
+        <div class="hero-trust-row">
+          <span>🔒 Şifreli veri iletimi (TLS)</span>
+          <span>🇹🇷 KVKK uyumlu</span>
+          <span>🇪🇺 GDPR uyumlu</span>
+        </div>
+      </div>
+      <div class="hero-visual" data-reveal>
+        <div class="float-card card-1">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </span>
+          Ece güvenli bölgede
+        </div>
+        <div class="phone-frame">
+          <div class="phone-screen">
+            <div class="phone-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h6M9 11h6M9 15h3"/></svg>
+              <span>Uygulama ekran görüntüsü<br>yakında burada</span>
+            </div>
+          </div>
+        </div>
+        <div class="float-card card-2">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01M10.3 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L14.7 3.86a2 2 0 00-3.4 0z"/></svg>
+          </span>
+          Risk uyarısı yok
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="ozellikler">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="section-tag">Özellikler</span>
+        <h2>Ailenizi korumak için ihtiyacınız olan her şey</h2>
+        <p>Tek bir uygulamada; konum, güvenlik ve dijital farkındalık.</p>
+      </div>
+      <div class="feature-grid">
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </div>
+          <h3>Canlı Konum Takibi</h3>
+          <p>Çocuğunuzun konumunu harita üzerinde gerçek zamanlı olarak görün, geçmiş rotayı inceleyin.</p>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l2.5 2.5L16 9"/></svg>
+          </div>
+          <h3>Güvenli Bölgeler</h3>
+          <p>Okul, ev veya spor salonu gibi bölgeler tanımlayın; giriş-çıkışlarda anında bildirim alın.</p>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 9v4M12 17h.01M10.3 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L14.7 3.86a2 2 0 00-3.4 0z"/></svg>
+          </div>
+          <h3>SOS Acil Bildirim</h3>
+          <p>Çocuğunuz tek dokunuşla yardım isteyebilir; anlık konum ve durum bilgisiyle size ulaşır.</p>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+          </div>
+          <h3>Mesaj Risk Analizi</h3>
+          <p>Şüpheli veya riskli içerikler cihaz üzerinde tespit edilir; size yalnızca bir uyarı ulaşır.</p>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+          </div>
+          <h3>Ekran Süresi</h3>
+          <p>Uygulama kullanım sürelerini görün, sağlıklı dijital alışkanlıklar için sınırlar belirleyin.</p>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8a6 6 0 00-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
+          </div>
+          <h3>Güvende Bildirimleri</h3>
+          <p>Pil azaldığında, bağlantı kesildiğinde veya güvenli bölge dışına çıkıldığında anında haberdar olun.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="trust" id="guven">
+    <div class="container">
+      <div class="trust-copy" data-reveal>
+        <span class="trust-tag">🔒 Mahremiyet önce gelir</span>
+        <h2>Mesajlar asla cihazdan çıkmaz.</h2>
+        <p class="lead">Mesaj risk analizi tamamen çocuğunuzun telefonunda yapılır. Sunucularımıza yalnızca bir risk skoru ve kategori bilgisi ulaşır — mesaj içeriğinin kendisi hiçbir zaman cihazdan dışarı gönderilmez.</p>
+        <ul class="trust-points">
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span> Analiz cihaz üzerinde (on-device) yapılır</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span> Ham mesaj metni sunuculara gönderilmez veya saklanmaz</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span> Tüm veri iletimi TLS ile şifrelenir</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span> KVKK ve GDPR ilkelerine uygun veri işleme</li>
+        </ul>
+        <div class="compliance-badges">
+          <span>🇹🇷 KVKK Uyumlu</span>
+          <span>🇪🇺 GDPR Uyumlu</span>
+          <span>🔐 Şifreli Veri İletimi (TLS)</span>
+        </div>
+      </div>
+      <div class="trust-card" data-reveal>
+        <div class="trust-flow">
+          <div class="trust-flow-step">
+            <div class="trust-flow-num">1</div>
+            <div><strong>Bildirim cihazda okunur</strong><span>Android bildirim erişimiyle mesaj içeriği yalnızca çocuğun telefonunda değerlendirilir.</span></div>
+          </div>
+          <div class="trust-flow-step">
+            <div class="trust-flow-num">2</div>
+            <div><strong>Risk skoru hesaplanır</strong><span>Analiz motoru cihaz üzerinde çalışır; ham metin cihazdan hiç ayrılmaz.</span></div>
+          </div>
+          <div class="trust-flow-step">
+            <div class="trust-flow-num">3</div>
+            <div><strong>Yalnızca sonuç iletilir</strong><span>Sunucumuza şifreli olarak yalnızca risk skoru, kategori ve zaman bilgisi ulaşır.</span></div>
+          </div>
+          <div class="trust-flow-step">
+            <div class="trust-flow-num">4</div>
+            <div><strong>Ebeveyn bilgilendirilir</strong><span>Riskli bir durum tespit edilirse anında bildirim alırsınız.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="nasil-calisir">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="section-tag">Nasıl Çalışır</span>
+        <h2>Üç adımda kurulum, saniyeler içinde koruma</h2>
+      </div>
+      <div class="how-steps">
+        <div class="how-step" data-reveal>
+          <div class="how-step-num">1</div>
+          <h3>Ebeveyn kurar</h3>
+          <p>Seyra'yı indirin, hesabınızı oluşturun ve ailenizi birkaç adımda tanımlayın.</p>
+        </div>
+        <div class="how-step" data-reveal>
+          <div class="how-step-num">2</div>
+          <h3>Çocuğu davet eder</h3>
+          <p>Davet bağlantısıyla çocuğunuzun cihazına Seyra'yı kolayca bağlayın.</p>
+        </div>
+        <div class="how-step" data-reveal>
+          <div class="how-step-num">3</div>
+          <h3>Seyra korur</h3>
+          <p>Konum, güvenli bölgeler ve risk uyarıları otomatik olarak çalışmaya başlar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="sss">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="section-tag">Sıkça Sorulan Sorular</span>
+        <h2>Merak edilenler</h2>
+      </div>
+      <div class="faq-list" data-reveal>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Seyra çocuğumun mesajlarını okuyor mu?
+            <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <p><strong class="no">Hayır.</strong> Mesaj analizi tamamen çocuğunuzun telefonunda yapılır; sunucularımıza yalnızca bir risk skoru ve kategori bilgisi ulaşır. Mesajın kendisi hiçbir zaman cihazdan çıkmaz ve tarafımızca saklanmaz.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Çocuğumun verileri ne kadar güvende?
+            <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <p>Tüm veriler şifreli olarak iletilir ve saklanır. Veri işleme yalnızca ebeveyn güvenliği amacıyla, KVKK ve GDPR ilkelerine uygun şekilde yapılır. Detaylar için <a href="privacy.html" style="color:var(--color-primary); font-weight:700;">gizlilik politikamıza</a> bakabilirsiniz.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Seyra pil tüketimini ne kadar etkiler?
+            <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <p>Seyra, konum güncellemelerini akıllı aralıklarla optimize eden düşük güç modunda çalışacak şekilde tasarlanmıştır. Amacımız günlük kullanımda fark edilir bir pil etkisi yaratmamaktır.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Hangi telefonlarda çalışır?
+            <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <p>Seyra öncelikle Android cihazlar için geliştirilmektedir. iOS desteği için planlarımızı ilerleyen dönemde duyuracağız.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Seyra ücretli mi?
+            <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <p>Lansman planı ve fiyatlandırma detayları yakında Google Play üzerinden duyurulacaktır. Erken erişim listesine katılarak ilk duyurulardan haberdar olabilirsiniz.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Çocuğum uygulamayı kapatabilir mi?
+            <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <p>Seyra, cihaz kapatma veya kaldırma girişimlerinde ebeveyni bilgilendirecek şekilde tasarlanmıştır; şeffaflık ve güven ilişkisini önemsiyoruz.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section id="cta">
+    <div class="cta-final" data-reveal>
+      <div class="container">
+        <h2>Ailenizi korumaya bugün başlayın</h2>
+        <p>Seyra çok yakında Google Play'de. Erken erişim listesine katılın, ilk duyurulardan haberdar olun.</p>
+        <div class="hero-actions">
+          <a href="mailto:info@seyraapp.com?subject=Seyra%20Erken%20Eri%C5%9Fim&body=Merhaba%2C%20Seyra%20erken%20eri%C5%9Fim%20listesine%20kat%C4%B1lmak%20istiyorum." class="btn btn-light">Erken erişime katıl</a>
+          <span class="badge-soon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1018 0 9 9 0 00-18 0z"/><path d="M12 7v5l3 2"/></svg>
+            Yakında Google Play'de
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="brand">
+          <img src="assets/img/logo.png" alt="Seyra logosu" width="36" height="36">
+          Seyra
+        </a>
+        <p>Aileler için tasarlanmış, mahremiyeti önceleyen çocuk güvenliği uygulaması.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Ürün</h4>
+        <ul>
+          <li><a href="#ozellikler">Özellikler</a></li>
+          <li><a href="#guven">Güvenlik</a></li>
+          <li><a href="#nasil-calisir">Nasıl Çalışır</a></li>
+          <li><a href="#sss">SSS</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kurumsal</h4>
+        <ul>
+          <li><a href="privacy.html">Gizlilik Politikası</a></li>
+          <li><a href="mailto:privacy@seyraapp.com">İletişim</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Seyra. Tüm hakları saklıdır.</span>
+      <span>privacy@seyraapp.com</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
